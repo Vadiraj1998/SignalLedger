@@ -13,9 +13,9 @@
     "oi_change_pct_24h": -9.596105784791938,
     "volume_usdt_24h": 50397570.77387,
     "volume_avg_7d": 28277863.35507,
-    "eod_price": null,
-    "move_pct": null,
-    "success": null,
-    "updated_at": null
+    "eod_price": 0.03702,
+    "move_pct": -3.719,
+    "success": true,
+    "updated_at": "2026-11-28T18:00:08.867724+00:00"
   }
 ]
