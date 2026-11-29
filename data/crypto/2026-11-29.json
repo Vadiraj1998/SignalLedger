@@ -1,0 +1,42 @@
+[
+  {
+    "date": "2026-11-29",
+    "symbol": "WIFUSDT",
+    "market": "crypto",
+    "filters": [
+      "VOLUME_SPIKE",
+      "DUMP_OI_CONFIRM"
+    ],
+    "bias": "short",
+    "price_at_scan": 0.1353,
+    "price_change_pct_24h": -5.649,
+    "funding_rate": -2.463e-05,
+    "oi_change_pct_24h": 8.672937123186715,
+    "volume_usdt_24h": 29574934.17304,
+    "volume_avg_7d": 16560785.515235713,
+    "eod_price": null,
+    "move_pct": null,
+    "success": null,
+    "updated_at": null
+  },
+  {
+    "date": "2026-11-29",
+    "symbol": "OPUSDT",
+    "market": "crypto",
+    "filters": [
+      "VOLUME_SPIKE",
+      "DUMP_OI_CONFIRM"
+    ],
+    "bias": "short",
+    "price_at_scan": 0.06826,
+    "price_change_pct_24h": -4.384,
+    "funding_rate": -0.0005394,
+    "oi_change_pct_24h": 13.543155470880691,
+    "volume_usdt_24h": 73851695.048084,
+    "volume_avg_7d": 26456811.75451886,
+    "eod_price": null,
+    "move_pct": null,
+    "success": null,
+    "updated_at": null
+  }
+]
