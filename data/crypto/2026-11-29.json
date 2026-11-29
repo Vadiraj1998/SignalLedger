@@ -14,10 +14,10 @@
     "oi_change_pct_24h": 8.672937123186715,
     "volume_usdt_24h": 29574934.17304,
     "volume_avg_7d": 16560785.515235713,
-    "eod_price": null,
-    "move_pct": null,
-    "success": null,
-    "updated_at": null
+    "eod_price": 0.1381,
+    "move_pct": 2.069,
+    "success": false,
+    "updated_at": "2026-11-29T18:00:03.278379+00:00"
   },
   {
     "date": "2026-11-29",
@@ -34,9 +34,9 @@
     "oi_change_pct_24h": 13.543155470880691,
     "volume_usdt_24h": 73851695.048084,
     "volume_avg_7d": 26456811.75451886,
-    "eod_price": null,
-    "move_pct": null,
-    "success": null,
-    "updated_at": null
+    "eod_price": 0.07117,
+    "move_pct": 4.263,
+    "success": false,
+    "updated_at": "2026-11-29T18:00:03.637837+00:00"
   }
 ]
