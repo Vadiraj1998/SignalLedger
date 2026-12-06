@@ -1,0 +1,116 @@
+[
+  {
+    "date": "2026-12-06",
+    "symbol": "BNBUSDT",
+    "market": "crypto",
+    "filters": [
+      "VOLUME_SPIKE"
+    ],
+    "bias": "neutral",
+    "price_at_scan": 425.32,
+    "price_change_pct_24h": -0.987,
+    "funding_rate": 0.0,
+    "oi_change_pct_24h": 4.504150644896359,
+    "volume_usdt_24h": 825827770.728,
+    "volume_avg_7d": 394096806.6716143,
+    "eod_price": null,
+    "move_pct": null,
+    "success": null,
+    "updated_at": null
+  },
+  {
+    "date": "2026-12-06",
+    "symbol": "SOLUSDT",
+    "market": "crypto",
+    "filters": [
+      "VOLUME_SPIKE"
+    ],
+    "bias": "neutral",
+    "price_at_scan": 56.6,
+    "price_change_pct_24h": -1.702,
+    "funding_rate": -1.141e-05,
+    "oi_change_pct_24h": -5.614718622352855,
+    "volume_usdt_24h": 3018563472.2818,
+    "volume_avg_7d": 1963982110.537286,
+    "eod_price": null,
+    "move_pct": null,
+    "success": null,
+    "updated_at": null
+  },
+  {
+    "date": "2026-12-06",
+    "symbol": "DOGEUSDT",
+    "market": "crypto",
+    "filters": [
+      "VOLUME_SPIKE"
+    ],
+    "bias": "neutral",
+    "price_at_scan": 0.04454,
+    "price_change_pct_24h": -5.072,
+    "funding_rate": 1.991e-05,
+    "oi_change_pct_24h": -2.243634654799849,
+    "volume_usdt_24h": 757013291.65701,
+    "volume_avg_7d": 440000108.61841714,
+    "eod_price": null,
+    "move_pct": null,
+    "success": null,
+    "updated_at": null
+  },
+  {
+    "date": "2026-12-06",
+    "symbol": "LTCUSDT",
+    "market": "crypto",
+    "filters": [
+      "VOLUME_SPIKE"
+    ],
+    "bias": "neutral",
+    "price_at_scan": 32.25,
+    "price_change_pct_24h": -3.903,
+    "funding_rate": -4.664e-05,
+    "oi_change_pct_24h": -7.838002855883183,
+    "volume_usdt_24h": 136259017.3,
+    "volume_avg_7d": 89940731.78952001,
+    "eod_price": null,
+    "move_pct": null,
+    "success": null,
+    "updated_at": null
+  },
+  {
+    "date": "2026-12-06",
+    "symbol": "MANAUSDT",
+    "market": "crypto",
+    "filters": [
+      "VOLUME_SPIKE"
+    ],
+    "bias": "neutral",
+    "price_at_scan": 0.04679,
+    "price_change_pct_24h": 1.168,
+    "funding_rate": -0.00035015,
+    "oi_change_pct_24h": 10.011959882942715,
+    "volume_usdt_24h": 5658737.8997,
+    "volume_avg_7d": 3412670.0139099997,
+    "eod_price": null,
+    "move_pct": null,
+    "success": null,
+    "updated_at": null
+  },
+  {
+    "date": "2026-12-06",
+    "symbol": "ARBUSDT",
+    "market": "crypto",
+    "filters": [
+      "VOLUME_SPIKE"
+    ],
+    "bias": "neutral",
+    "price_at_scan": 0.10135,
+    "price_change_pct_24h": -2.304,
+    "funding_rate": 7.979e-05,
+    "oi_change_pct_24h": -4.344662614211444,
+    "volume_usdt_24h": 104560031.883014,
+    "volume_avg_7d": 66836614.78927529,
+    "eod_price": null,
+    "move_pct": null,
+    "success": null,
+    "updated_at": null
+  }
+]
