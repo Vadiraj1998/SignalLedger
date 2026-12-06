@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-11-29T02:30:02.702057",
-  "total_signals": 1876,
-  "overall_win_rate_pct": 36.7,
-  "overall_avg_win_pct": 3.84,
-  "overall_avg_loss_pct": 0.34,
-  "overall_expectancy_pct": 1.192,
+  "generated_at": "2026-12-06T02:30:02.504350",
+  "total_signals": 1926,
+  "overall_win_rate_pct": 37.7,
+  "overall_avg_win_pct": 3.86,
+  "overall_avg_loss_pct": 0.35,
+  "overall_expectancy_pct": 1.238,
   "filters": {
     "VOLUME_SPIKE": {
-      "signals": 521,
-      "evaluated": 519,
-      "wins": 384,
-      "losses": 135,
-      "pending": 2,
-      "win_rate_pct": 74.0,
-      "avg_win_move_pct": 5.27,
-      "avg_loss_move_pct": 1.58
+      "signals": 571,
+      "evaluated": 565,
+      "wins": 421,
+      "losses": 144,
+      "pending": 6,
+      "win_rate_pct": 74.5,
+      "avg_win_move_pct": 5.18,
+      "avg_loss_move_pct": 1.55
     },
     "MOMENTUM_OI_CONFIRM": {
       "signals": 89,
@@ -37,23 +37,23 @@
       "avg_loss_move_pct": 2.57
     },
     "DUMP_OI_CONFIRM": {
-      "signals": 41,
-      "evaluated": 39,
-      "wins": 25,
-      "losses": 14,
-      "pending": 2,
-      "win_rate_pct": 64.1,
-      "avg_win_move_pct": 5.2,
-      "avg_loss_move_pct": 2.87
+      "signals": 45,
+      "evaluated": 45,
+      "wins": 29,
+      "losses": 16,
+      "pending": 0,
+      "win_rate_pct": 64.4,
+      "avg_win_move_pct": 5.13,
+      "avg_loss_move_pct": 2.91
     },
     "OI_SURGE": {
-      "signals": 33,
-      "evaluated": 33,
-      "wins": 18,
+      "signals": 34,
+      "evaluated": 34,
+      "wins": 19,
       "losses": 15,
       "pending": 0,
-      "win_rate_pct": 54.5,
-      "avg_win_move_pct": 6.74,
+      "win_rate_pct": 55.9,
+      "avg_win_move_pct": 6.75,
       "avg_loss_move_pct": 5.3
     },
     "NEAR_52W_HIGH": {
@@ -89,11 +89,11 @@
   },
   "markets": {
     "crypto": {
-      "signals": 593,
-      "wins": 487,
-      "losses": 217,
-      "pending": 4,
-      "win_rate_pct": 69.2
+      "signals": 643,
+      "wins": 529,
+      "losses": 228,
+      "pending": 6,
+      "win_rate_pct": 69.9
     },
     "stock": {
       "signals": 1283,
@@ -106,20 +106,14 @@
   "top_symbols": [
     {
       "symbol": "NEARUSDT",
-      "signals": 25,
-      "wins": 26,
-      "win_rate_pct": 104.0
+      "signals": 27,
+      "wins": 28,
+      "win_rate_pct": 103.7
     },
     {
       "symbol": "SUIUSDT",
-      "signals": 19,
-      "wins": 19,
-      "win_rate_pct": 100.0
-    },
-    {
-      "symbol": "AAVEUSDT",
-      "signals": 20,
-      "wins": 20,
+      "signals": 21,
+      "wins": 21,
       "win_rate_pct": 100.0
     },
     {
@@ -130,15 +124,15 @@
     },
     {
       "symbol": "ADAUSDT",
-      "signals": 25,
-      "wins": 24,
-      "win_rate_pct": 96.0
+      "signals": 27,
+      "wins": 26,
+      "win_rate_pct": 96.3
     },
     {
-      "symbol": "ARBUSDT",
-      "signals": 23,
-      "wins": 22,
-      "win_rate_pct": 95.7
+      "symbol": "AAVEUSDT",
+      "signals": 22,
+      "wins": 21,
+      "win_rate_pct": 95.5
     },
     {
       "symbol": "SEIUSDT",
@@ -147,22 +141,28 @@
       "win_rate_pct": 94.3
     },
     {
+      "symbol": "ARBUSDT",
+      "signals": 26,
+      "wins": 24,
+      "win_rate_pct": 92.3
+    },
+    {
       "symbol": "XRPUSDT",
-      "signals": 21,
-      "wins": 19,
-      "win_rate_pct": 90.5
+      "signals": 23,
+      "wins": 21,
+      "win_rate_pct": 91.3
     },
     {
       "symbol": "UNIUSDT",
-      "signals": 29,
-      "wins": 26,
-      "win_rate_pct": 89.7
+      "signals": 31,
+      "wins": 28,
+      "win_rate_pct": 90.3
     },
     {
-      "symbol": "AVAXUSDT",
-      "signals": 25,
-      "wins": 22,
-      "win_rate_pct": 88.0
+      "symbol": "SOLUSDT",
+      "signals": 18,
+      "wins": 16,
+      "win_rate_pct": 88.9
     }
   ]
 }
