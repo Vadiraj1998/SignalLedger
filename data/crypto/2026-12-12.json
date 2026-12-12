@@ -1,0 +1,21 @@
+[
+  {
+    "date": "2026-12-12",
+    "symbol": "LTCUSDT",
+    "market": "crypto",
+    "filters": [
+      "VOLUME_SPIKE"
+    ],
+    "bias": "neutral",
+    "price_at_scan": 38.64,
+    "price_change_pct_24h": 7.423,
+    "funding_rate": 4.841e-05,
+    "oi_change_pct_24h": 7.062667009550812,
+    "volume_usdt_24h": 143284366.65,
+    "volume_avg_7d": 84265959.07056999,
+    "eod_price": null,
+    "move_pct": null,
+    "success": null,
+    "updated_at": null
+  }
+]
