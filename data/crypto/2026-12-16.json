@@ -1,0 +1,21 @@
+[
+  {
+    "date": "2026-12-16",
+    "symbol": "WIFUSDT",
+    "market": "crypto",
+    "filters": [
+      "VOLUME_SPIKE"
+    ],
+    "bias": "neutral",
+    "price_at_scan": 0.0992,
+    "price_change_pct_24h": -5.882,
+    "funding_rate": -1.909e-05,
+    "oi_change_pct_24h": 1.0240984526493773,
+    "volume_usdt_24h": 23056387.439,
+    "volume_avg_7d": 10490698.890264286,
+    "eod_price": null,
+    "move_pct": null,
+    "success": null,
+    "updated_at": null
+  }
+]
