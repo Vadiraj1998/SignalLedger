@@ -13,10 +13,10 @@
     "oi_change_pct_24h": 2.7135143984599654,
     "volume_usdt_24h": 9312621332.41,
     "volume_avg_7d": 5711057260.868144,
-    "eod_price": null,
-    "move_pct": null,
-    "success": null,
-    "updated_at": null
+    "eod_price": 1495.29,
+    "move_pct": 4.056,
+    "success": true,
+    "updated_at": "2026-12-18T18:00:02.321511+00:00"
   },
   {
     "date": "2026-12-18",
@@ -32,10 +32,10 @@
     "oi_change_pct_24h": 0.7562648782269614,
     "volume_usdt_24h": 121114861.2564,
     "volume_avg_7d": 80462610.13622858,
-    "eod_price": null,
-    "move_pct": null,
-    "success": null,
-    "updated_at": null
+    "eod_price": 0.1292,
+    "move_pct": 1.732,
+    "success": true,
+    "updated_at": "2026-12-18T18:00:02.677276+00:00"
   },
   {
     "date": "2026-12-18",
@@ -51,9 +51,9 @@
     "oi_change_pct_24h": 3.2575010340342074,
     "volume_usdt_24h": 19317386.65372,
     "volume_avg_7d": 11969652.572912857,
-    "eod_price": null,
-    "move_pct": null,
-    "success": null,
-    "updated_at": null
+    "eod_price": 0.114,
+    "move_pct": 2.242,
+    "success": true,
+    "updated_at": "2026-12-18T18:00:02.993714+00:00"
   }
 ]
