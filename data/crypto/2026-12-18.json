@@ -1,0 +1,59 @@
+[
+  {
+    "date": "2026-12-18",
+    "symbol": "ETHUSDT",
+    "market": "crypto",
+    "filters": [
+      "VOLUME_SPIKE"
+    ],
+    "bias": "neutral",
+    "price_at_scan": 1437.0,
+    "price_change_pct_24h": 5.673,
+    "funding_rate": 0.0001,
+    "oi_change_pct_24h": 2.7135143984599654,
+    "volume_usdt_24h": 9312621332.41,
+    "volume_avg_7d": 5711057260.868144,
+    "eod_price": null,
+    "move_pct": null,
+    "success": null,
+    "updated_at": null
+  },
+  {
+    "date": "2026-12-18",
+    "symbol": "ADAUSDT",
+    "market": "crypto",
+    "filters": [
+      "VOLUME_SPIKE"
+    ],
+    "bias": "neutral",
+    "price_at_scan": 0.127,
+    "price_change_pct_24h": 5.394,
+    "funding_rate": 0.0001,
+    "oi_change_pct_24h": 0.7562648782269614,
+    "volume_usdt_24h": 121114861.2564,
+    "volume_avg_7d": 80462610.13622858,
+    "eod_price": null,
+    "move_pct": null,
+    "success": null,
+    "updated_at": null
+  },
+  {
+    "date": "2026-12-18",
+    "symbol": "WIFUSDT",
+    "market": "crypto",
+    "filters": [
+      "VOLUME_SPIKE"
+    ],
+    "bias": "neutral",
+    "price_at_scan": 0.1115,
+    "price_change_pct_24h": 7.625,
+    "funding_rate": 5e-05,
+    "oi_change_pct_24h": 3.2575010340342074,
+    "volume_usdt_24h": 19317386.65372,
+    "volume_avg_7d": 11969652.572912857,
+    "eod_price": null,
+    "move_pct": null,
+    "success": null,
+    "updated_at": null
+  }
+]
