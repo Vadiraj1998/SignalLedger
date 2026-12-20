@@ -1,29 +1,29 @@
 {
-  "generated_at": "2026-12-13T02:30:02.775670",
-  "total_signals": 1928,
-  "overall_win_rate_pct": 38.0,
+  "generated_at": "2026-12-20T02:30:02.417603",
+  "total_signals": 1934,
+  "overall_win_rate_pct": 38.2,
   "overall_avg_win_pct": 3.89,
   "overall_avg_loss_pct": 0.35,
-  "overall_expectancy_pct": 1.26,
+  "overall_expectancy_pct": 1.268,
   "filters": {
     "VOLUME_SPIKE": {
-      "signals": 572,
-      "evaluated": 572,
-      "wins": 428,
+      "signals": 576,
+      "evaluated": 576,
+      "wins": 432,
       "losses": 144,
       "pending": 0,
-      "win_rate_pct": 74.8,
-      "avg_win_move_pct": 5.22,
+      "win_rate_pct": 75.0,
+      "avg_win_move_pct": 5.2,
       "avg_loss_move_pct": 1.55
     },
     "MOMENTUM_OI_CONFIRM": {
-      "signals": 89,
-      "evaluated": 89,
-      "wins": 50,
+      "signals": 91,
+      "evaluated": 91,
+      "wins": 52,
       "losses": 39,
       "pending": 0,
-      "win_rate_pct": 56.2,
-      "avg_win_move_pct": 5.38,
+      "win_rate_pct": 57.1,
+      "avg_win_move_pct": 5.25,
       "avg_loss_move_pct": 4.77
     },
     "FUNDING_EXTREME_LONG": {
@@ -89,11 +89,11 @@
   },
   "markets": {
     "crypto": {
-      "signals": 645,
-      "wins": 537,
+      "signals": 651,
+      "wins": 543,
       "losses": 228,
       "pending": 0,
-      "win_rate_pct": 70.2
+      "win_rate_pct": 70.4
     },
     "stock": {
       "signals": 1283,
@@ -124,9 +124,9 @@
     },
     {
       "symbol": "ADAUSDT",
-      "signals": 27,
-      "wins": 26,
-      "win_rate_pct": 96.3
+      "signals": 28,
+      "wins": 27,
+      "win_rate_pct": 96.4
     },
     {
       "symbol": "ARBUSDT",
