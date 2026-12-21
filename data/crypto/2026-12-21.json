@@ -1,0 +1,21 @@
+[
+  {
+    "date": "2026-12-21",
+    "symbol": "OPUSDT",
+    "market": "crypto",
+    "filters": [
+      "DUMP_OI_CONFIRM"
+    ],
+    "bias": "short",
+    "price_at_scan": 0.05972,
+    "price_change_pct_24h": -6.042,
+    "funding_rate": -0.00031811,
+    "oi_change_pct_24h": 10.625721672192459,
+    "volume_usdt_24h": 24586949.309175,
+    "volume_avg_7d": 20391778.608285286,
+    "eod_price": null,
+    "move_pct": null,
+    "success": null,
+    "updated_at": null
+  }
+]
