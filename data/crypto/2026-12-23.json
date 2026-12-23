@@ -1,0 +1,40 @@
+[
+  {
+    "date": "2026-12-23",
+    "symbol": "NEARUSDT",
+    "market": "crypto",
+    "filters": [
+      "VOLUME_SPIKE"
+    ],
+    "bias": "neutral",
+    "price_at_scan": 2.241,
+    "price_change_pct_24h": 2.987,
+    "funding_rate": 0.0001,
+    "oi_change_pct_24h": 7.805670294179061,
+    "volume_usdt_24h": 330726388.932,
+    "volume_avg_7d": 199720784.68314287,
+    "eod_price": null,
+    "move_pct": null,
+    "success": null,
+    "updated_at": null
+  },
+  {
+    "date": "2026-12-23",
+    "symbol": "ATOMUSDT",
+    "market": "crypto",
+    "filters": [
+      "VOLUME_SPIKE"
+    ],
+    "bias": "neutral",
+    "price_at_scan": 0.964,
+    "price_change_pct_24h": 7.23,
+    "funding_rate": 5.28e-05,
+    "oi_change_pct_24h": 4.102185270357964,
+    "volume_usdt_24h": 16417477.678,
+    "volume_avg_7d": 10389230.312755715,
+    "eod_price": null,
+    "move_pct": null,
+    "success": null,
+    "updated_at": null
+  }
+]
