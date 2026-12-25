@@ -1,0 +1,40 @@
+[
+  {
+    "date": "2026-12-25",
+    "symbol": "XRPUSDT",
+    "market": "crypto",
+    "filters": [
+      "VOLUME_SPIKE"
+    ],
+    "bias": "neutral",
+    "price_at_scan": 0.8109,
+    "price_change_pct_24h": 4.646,
+    "funding_rate": 0.0001,
+    "oi_change_pct_24h": 7.702250207749682,
+    "volume_usdt_24h": 760559993.7822,
+    "volume_avg_7d": 479034384.5227929,
+    "eod_price": null,
+    "move_pct": null,
+    "success": null,
+    "updated_at": null
+  },
+  {
+    "date": "2026-12-25",
+    "symbol": "MANAUSDT",
+    "market": "crypto",
+    "filters": [
+      "VOLUME_SPIKE"
+    ],
+    "bias": "neutral",
+    "price_at_scan": 0.04778,
+    "price_change_pct_24h": 2.576,
+    "funding_rate": 0.0001,
+    "oi_change_pct_24h": 0.09406633925531996,
+    "volume_usdt_24h": 2807425.39989,
+    "volume_avg_7d": 1747379.9054557143,
+    "eod_price": null,
+    "move_pct": null,
+    "success": null,
+    "updated_at": null
+  }
+]
