@@ -1,0 +1,97 @@
+[
+  {
+    "date": "2026-12-31",
+    "symbol": "WIFUSDT",
+    "market": "crypto",
+    "filters": [
+      "VOLUME_SPIKE"
+    ],
+    "bias": "neutral",
+    "price_at_scan": 0.1185,
+    "price_change_pct_24h": 0.594,
+    "funding_rate": 5e-05,
+    "oi_change_pct_24h": 4.946149679848779,
+    "volume_usdt_24h": 19185197.84363,
+    "volume_avg_7d": 9315534.82206857,
+    "eod_price": null,
+    "move_pct": null,
+    "success": null,
+    "updated_at": null
+  },
+  {
+    "date": "2026-12-31",
+    "symbol": "NEARUSDT",
+    "market": "crypto",
+    "filters": [
+      "VOLUME_SPIKE"
+    ],
+    "bias": "neutral",
+    "price_at_scan": 2.549,
+    "price_change_pct_24h": 11.798,
+    "funding_rate": 0.0001,
+    "oi_change_pct_24h": 4.514129322677557,
+    "volume_usdt_24h": 402658012.148,
+    "volume_avg_7d": 196736867.10314283,
+    "eod_price": null,
+    "move_pct": null,
+    "success": null,
+    "updated_at": null
+  },
+  {
+    "date": "2026-12-31",
+    "symbol": "SANDUSDT",
+    "market": "crypto",
+    "filters": [
+      "VOLUME_SPIKE"
+    ],
+    "bias": "neutral",
+    "price_at_scan": 0.02936,
+    "price_change_pct_24h": 7.075,
+    "funding_rate": 0.0001,
+    "oi_change_pct_24h": 0.9433775884175436,
+    "volume_usdt_24h": 8165578.11513,
+    "volume_avg_7d": 5081488.111795714,
+    "eod_price": null,
+    "move_pct": null,
+    "success": null,
+    "updated_at": null
+  },
+  {
+    "date": "2026-12-31",
+    "symbol": "MANAUSDT",
+    "market": "crypto",
+    "filters": [
+      "VOLUME_SPIKE"
+    ],
+    "bias": "neutral",
+    "price_at_scan": 0.0455,
+    "price_change_pct_24h": 0.999,
+    "funding_rate": 0.0001,
+    "oi_change_pct_24h": 8.822186797865134,
+    "volume_usdt_24h": 7134663.70463,
+    "volume_avg_7d": 2659462.8380714287,
+    "eod_price": null,
+    "move_pct": null,
+    "success": null,
+    "updated_at": null
+  },
+  {
+    "date": "2026-12-31",
+    "symbol": "OPUSDT",
+    "market": "crypto",
+    "filters": [
+      "VOLUME_SPIKE"
+    ],
+    "bias": "neutral",
+    "price_at_scan": 0.06653,
+    "price_change_pct_24h": 8.834,
+    "funding_rate": 0.0001,
+    "oi_change_pct_24h": -2.152591411079874,
+    "volume_usdt_24h": 28437297.517317,
+    "volume_avg_7d": 15697303.643953715,
+    "eod_price": null,
+    "move_pct": null,
+    "success": null,
+    "updated_at": null
+  }
+]
