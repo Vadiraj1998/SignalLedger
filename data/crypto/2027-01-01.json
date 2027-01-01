@@ -1,0 +1,154 @@
+[
+  {
+    "date": "2027-01-01",
+    "symbol": "SOLUSDT",
+    "market": "crypto",
+    "filters": [
+      "VOLUME_SPIKE"
+    ],
+    "bias": "neutral",
+    "price_at_scan": 59.79,
+    "price_change_pct_24h": -0.928,
+    "funding_rate": -0.00012068,
+    "oi_change_pct_24h": 2.4734015695297824,
+    "volume_usdt_24h": 1597230554.018,
+    "volume_avg_7d": 918484276.6289713,
+    "eod_price": null,
+    "move_pct": null,
+    "success": null,
+    "updated_at": null
+  },
+  {
+    "date": "2027-01-01",
+    "symbol": "ADAUSDT",
+    "market": "crypto",
+    "filters": [
+      "VOLUME_SPIKE"
+    ],
+    "bias": "neutral",
+    "price_at_scan": 0.1247,
+    "price_change_pct_24h": -1.501,
+    "funding_rate": 0.0001,
+    "oi_change_pct_24h": -2.90640338221674,
+    "volume_usdt_24h": 150858566.3835,
+    "volume_avg_7d": 93836374.38551429,
+    "eod_price": null,
+    "move_pct": null,
+    "success": null,
+    "updated_at": null
+  },
+  {
+    "date": "2027-01-01",
+    "symbol": "NEARUSDT",
+    "market": "crypto",
+    "filters": [
+      "VOLUME_SPIKE"
+    ],
+    "bias": "neutral",
+    "price_at_scan": 2.501,
+    "price_change_pct_24h": -1.922,
+    "funding_rate": 0.0001,
+    "oi_change_pct_24h": -7.21585346786113,
+    "volume_usdt_24h": 347156384.344,
+    "volume_avg_7d": 219792273.26342854,
+    "eod_price": null,
+    "move_pct": null,
+    "success": null,
+    "updated_at": null
+  },
+  {
+    "date": "2027-01-01",
+    "symbol": "ATOMUSDT",
+    "market": "crypto",
+    "filters": [
+      "VOLUME_SPIKE"
+    ],
+    "bias": "neutral",
+    "price_at_scan": 0.951,
+    "price_change_pct_24h": 3.934,
+    "funding_rate": 0.0001,
+    "oi_change_pct_24h": 3.37520662152566,
+    "volume_usdt_24h": 22508737.741,
+    "volume_avg_7d": 6905904.923877142,
+    "eod_price": null,
+    "move_pct": null,
+    "success": null,
+    "updated_at": null
+  },
+  {
+    "date": "2027-01-01",
+    "symbol": "JUPUSDT",
+    "market": "crypto",
+    "filters": [
+      "VOLUME_SPIKE"
+    ],
+    "bias": "neutral",
+    "price_at_scan": 0.1893,
+    "price_change_pct_24h": -3.566,
+    "funding_rate": -3.378e-05,
+    "oi_change_pct_24h": 0.9172758006877134,
+    "volume_usdt_24h": 12580095.1012,
+    "volume_avg_7d": 7429503.9213000005,
+    "eod_price": null,
+    "move_pct": null,
+    "success": null,
+    "updated_at": null
+  },
+  {
+    "date": "2027-01-01",
+    "symbol": "SANDUSDT",
+    "market": "crypto",
+    "filters": [
+      "VOLUME_SPIKE"
+    ],
+    "bias": "neutral",
+    "price_at_scan": 0.02752,
+    "price_change_pct_24h": -6.235,
+    "funding_rate": -2.073e-05,
+    "oi_change_pct_24h": -1.223454497859337,
+    "volume_usdt_24h": 9519038.38495,
+    "volume_avg_7d": 5557578.4110571435,
+    "eod_price": null,
+    "move_pct": null,
+    "success": null,
+    "updated_at": null
+  },
+  {
+    "date": "2027-01-01",
+    "symbol": "SUIUSDT",
+    "market": "crypto",
+    "filters": [
+      "VOLUME_SPIKE"
+    ],
+    "bias": "neutral",
+    "price_at_scan": 0.5495,
+    "price_change_pct_24h": -1.08,
+    "funding_rate": -6.61e-05,
+    "oi_change_pct_24h": -2.4063734163378867,
+    "volume_usdt_24h": 141462012.5724,
+    "volume_avg_7d": 91538502.83992286,
+    "eod_price": null,
+    "move_pct": null,
+    "success": null,
+    "updated_at": null
+  },
+  {
+    "date": "2027-01-01",
+    "symbol": "SEIUSDT",
+    "market": "crypto",
+    "filters": [
+      "VOLUME_SPIKE"
+    ],
+    "bias": "neutral",
+    "price_at_scan": 0.02957,
+    "price_change_pct_24h": -1.203,
+    "funding_rate": -0.00018135,
+    "oi_change_pct_24h": 4.79192751396544,
+    "volume_usdt_24h": 10933433.78423,
+    "volume_avg_7d": 5956514.524435714,
+    "eod_price": null,
+    "move_pct": null,
+    "success": null,
+    "updated_at": null
+  }
+]
